@@ -1,0 +1,49 @@
+
+# =======================================================================
+# ANGULAR (FRONTEND)
+# =======================================================================
+
+# Dependencies
+node_modules/
+/npm-debug.log
+/yarn-error.log
+
+# Build outputs
+/dist/
+/.angular/
+
+# IDE/Editor specific files for Angular ecosystem
+.workspace/
+.project
+.idea/
+
+# =======================================================================
+# GENERAL / IDEs & EDITORS
+# =======================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Environment variables / Secrets (Crucial!)
+.env
+.env.local
+.env.*.local
